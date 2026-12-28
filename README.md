@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/9fb3c648-b6f1-4c47-90fb-db30cd0aaa3f
+
 # Fish tank water widget
 
 An iPhone Home Screen widget that tracks how much water I drink each day. The more I drink, the bigger the fish and its tank get: from a guppy in a plastic bag at 200 ml to a whole aquarium at 3 L.
