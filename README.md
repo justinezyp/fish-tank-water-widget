@@ -6,6 +6,12 @@ An iPhone Home Screen widget that tracks how much water I drink each day. The mo
 
 ![Today, the last 7 days, and the aquarium at 3 L, with example numbers](design/previews/design-e.png)
 
+## Demo video
+
+<a href="demo/demo.mp4"><img src="demo/poster.jpg" width="360" alt="Watch the 29-second demo video of the widget on a phone"></a>
+
+Click the picture to watch (29 seconds, no sound). It is an animation with example numbers, made with the widget's own code. It is not a screen recording.
+
 ## How it works
 
 - Tap the pink button to fill the glass by another 100 ml, up to 500 ml. After that it starts again at 100 ml. In the wide size, − and + change it by 50 ml.
@@ -39,6 +45,7 @@ At 0 ml the bag has water but no fish. If a drink doesn't reach the next tank, t
 - `widget/widget.js`: the code of the widget
 - `widget/widget.json`: its settings
 - `widget/save-test.js`: a test of adding, undo, midnight and saving. Run it with `node widget/save-test.js`
+- `demo/`: the demo video and its cover picture
 - `tanks/`: the 10 drawings as SVG files
 - `design/previews/`: pictures of the designs, with [the first six side by side](design/previews/all-designs.png)
 - `design/canvas-source/`: source files of the Claude design canvas. They need that canvas to run, so they don't work if you open them in a browser
