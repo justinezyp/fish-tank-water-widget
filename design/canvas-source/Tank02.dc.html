@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Two neon tetras in a jam jar</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: {{size}}px; height: {{size}}px; background: {{bg}}">
+<svg viewBox="0 0 300 300" width="100%" height="100%" role="img" aria-label="Two neon tetras in a jam jar" style="display: block">
+<defs><linearGradient id="t2w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4F0F2"/><stop offset="1" stop-color="#4DBBD2"/></linearGradient><clipPath id="t2c"><path d="M92 74H208C208 92 226 92 226 114V246C226 260 216 268 202 268H98C84 268 74 260 74 246V114C74 92 92 92 92 74Z"/></clipPath></defs><ellipse cx="156" cy="270" rx="88" ry="9" fill="#C9574F"/><g clip-path="url(#t2c)"><rect width="300" height="300" fill="#FFD0C8"/><rect y="112" width="300" height="200" fill="url(#t2w)"/><rect y="112" width="300" height="6" fill="#E8FBFC"/><path d="M185 262C170 223.6 204 204.4 188 166C214 204.4 190 228.4 201 262Z" fill="#2E9E6B"/><path d="M198 262C188 233.2 218 218.8 210 190.0C228 223.6 206 238.0 212 262Z" fill="#47BE82"/><path d="M60 250Q110 238 150 250T240 246V300H60Z" fill="#8E6BD8"/><path d="M60 260Q110 250 150 260T240 256V300H60Z" fill="#6F4DBC"/><g fill="#C9B4F5"><ellipse cx="92" cy="256" rx="4" ry="3"/><ellipse cx="118" cy="261" rx="5" ry="3"/><ellipse cx="140" cy="266" rx="4" ry="3"/><ellipse cx="168" cy="256" rx="5" ry="3"/><ellipse cx="204" cy="261" rx="4" ry="3"/></g></g><g transform="translate(134 158) rotate(0) scale(0.98 0.98)"><path d="M34 0L58 -17C54 -4 54 4 58 17Z" fill="#F4A6B8"/><path d="M-6 -12L8 -26L14 -10Z" fill="#F4A6B8"/><path d="M-46 1C-34 -17 6 -18 40 -3V4C8 18 -32 17 -46 1Z" fill="#E9F3F7"/><path d="M-4 3H40C22 14 6 16 -8 14Z" fill="#EF3340"/><path d="M-42 -4C-26 -13 6 -12 38 -3C6 -2 -20 1 -42 2Z" fill="#1787F0"/><path d="M-34 -6C-20 -10 4 -10 24 -5" stroke="#8FE3FF" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="-32" cy="0" r="6" fill="#fff"/><circle cx="-32.9" cy="0" r="3.9" fill="#22131A"/><circle cx="-34.1" cy="-1.8" r="1.4" fill="#fff"/></g><g transform="translate(154 212) rotate(-6) scale(0.8 0.8)"><path d="M34 0L58 -17C54 -4 54 4 58 17Z" fill="#F4A6B8"/><path d="M-6 -12L8 -26L14 -10Z" fill="#F4A6B8"/><path d="M-46 1C-34 -17 6 -18 40 -3V4C8 18 -32 17 -46 1Z" fill="#E9F3F7"/><path d="M-4 3H40C22 14 6 16 -8 14Z" fill="#EF3340"/><path d="M-42 -4C-26 -13 6 -12 38 -3C6 -2 -20 1 -42 2Z" fill="#1787F0"/><path d="M-34 -6C-20 -10 4 -10 24 -5" stroke="#8FE3FF" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="-32" cy="0" r="6" fill="#fff"/><circle cx="-32.9" cy="0" r="3.9" fill="#22131A"/><circle cx="-34.1" cy="-1.8" r="1.4" fill="#fff"/></g><g fill="none" stroke="#fff" stroke-width="2.2"><circle cx="108" cy="136" r="4"/><circle cx="114" cy="126" r="3"/></g><path d="M92 74H208C208 92 226 92 226 114V246C226 260 216 268 202 268H98C84 268 74 260 74 246V114C74 92 92 92 92 74Z" fill="none" stroke="#fff" stroke-width="5"/><rect x="86" y="42" width="128" height="30" rx="6" fill="#E5383B"/><path d="M86 60H214V66C214 69 211 72 208 72H92C89 72 86 69 86 66Z" fill="#B3202A"/><path d="M104 48v18M124 48v18M144 48v18M164 48v18M184 48v18M200 48v18" stroke="#FF8086" stroke-width="3.5" stroke-linecap="round"/><path d="M90 126V206M90 222v6" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+</svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":450,"height":450}}'>
+class Component extends DCLogic {
+renderVals() { return { size: this.props.size ?? 450, bg: this.props.bg ?? '#F88379', full: !this.props.empty, alone: this.props.size === undefined }; }
+}
+</script>
+</body>
+</html>
