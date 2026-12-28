@@ -11,6 +11,7 @@ A phone Home Screen widget that tracks how much water I drink each day. The more
 - Tap the pink button to fill the glass by another 100 ml, up to 500 ml. After that it starts again at 100 ml.
 - Tap **Add** to add that amount to today's total.
 - The wide size also has − and + for steps of 50 ml, and an Undo button.
+- `NAME` at the top is a placeholder for the name of the person using the widget.
 - The background is coral pink, `#F88379`. At 3 L the area above the buttons turns into an aquarium.
 
 ## The 10 tanks
