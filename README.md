@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/9fb3c648-b6f1-4c47-90fb-db30cd0aaa3f
-
 # Fish tank water widget
 
 An iPhone Home Screen widget that tracks how much water I drink each day. The more I drink, the bigger the fish and its tank get: from a guppy in a plastic bag at 200 ml to a whole aquarium at 3 L.
@@ -9,12 +5,6 @@ An iPhone Home Screen widget that tracks how much water I drink each day. The mo
 **Status:** version 1 is built.
 
 ![Today, the last 7 days, and the aquarium at 3 L, with example numbers](design/previews/design-e.png)
-
-## Demo video
-
-<a href="demo/demo.mp4"><img src="demo/poster.jpg" width="360" alt="Watch the 29-second demo video of the widget on a phone"></a>
-
-Click the picture to watch (29 seconds, no sound). It is an animation with example numbers, made with the widget's own code. It is not a screen recording.
 
 ## How it works
 
@@ -43,6 +33,12 @@ Click the picture to watch (29 seconds, no sound). It is an animation with examp
 | 3 L | Stingray, whale shark and turtle | Aquarium tunnel |
 
 At 0 ml the bag has water but no fish. If a drink doesn't reach the next tank, the picture flips, so every tap changes something.
+
+## Demo video
+
+https://github.com/user-attachments/assets/9fb3c648-b6f1-4c47-90fb-db30cd0aaa3f
+
+29 seconds, no sound. It is an animation with example numbers, made with the widget's own code. It is not a screen recording.
 
 ## What's in this repository
 
