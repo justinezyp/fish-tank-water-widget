@@ -1,18 +1,19 @@
 # Fish tank water widget
 
-A phone Home Screen widget that tracks how much water I drink each day. The more I drink, the bigger the fish and its tank get: from a guppy in a plastic bag at 200 ml to a stingray aquarium at 3 L.
+An iPhone Home Screen widget that tracks how much water I drink each day. The more I drink, the bigger the fish and its tank get: from a guppy in a plastic bag at 200 ml to a whole aquarium at 3 L.
 
-**Status:** design stage. The widget itself is not built yet.
+**Status:** version 1 is built. It has passed the checks on a computer, but is not tested on an iPhone yet.
 
-## Chosen design: E, fill the glass
+![Today, the last 7 days, and the aquarium at 3 L, with example numbers](design/previews/design-e.png)
 
-![Design E at 200 ml, 1 L, 2.2 L and 3 L, in the small and wide sizes](design/previews/design-e.png)
+## How it works
 
-- Tap the pink button to fill the glass by another 100 ml, up to 500 ml. After that it starts again at 100 ml.
-- Tap **Add** to add that amount to today's total.
-- The wide size also has − and + for steps of 50 ml, and an Undo button.
-- `NAME` at the top is a placeholder for the name of the person using the widget.
-- The background is coral pink, `#F88379`. At 3 L the area above the buttons turns into an aquarium.
+- Tap the pink button to fill the glass by another 100 ml, up to 500 ml. After that it starts again at 100 ml. In the wide size, − and + change it by 50 ml.
+- Tap **Add** to add that amount to today's total. **Undo** takes the last one back.
+- The round button shows the last 7 days as small tanks. The large size shows the last 30 days.
+- At 3 L everything above the bar turns into an aquarium.
+- At midnight it starts again with an empty bag.
+- **Save to Google Sheets** writes one row per day (date and ml) for every day since the last save. It only saves after a tap.
 
 ## The 10 tanks
 
@@ -29,21 +30,27 @@ A phone Home Screen widget that tracks how much water I drink each day. The more
 | 1.8 L | Angelfish | Planted tank |
 | 2.2 L | Reef fish | Coral tank |
 | 2.6 L | Reef shark | Glass column |
-| 3 L | Stingray | Aquarium tunnel |
+| 3 L | Stingray, whale shark and turtle | Aquarium tunnel |
 
 At 0 ml the bag has water but no fish. If a drink doesn't reach the next tank, the picture flips, so every tap changes something.
 
 ## What's in this repository
 
+- `widget/widget.js`: the code of the widget
+- `widget/widget.json`: its settings
+- `widget/save-test.js`: a test of adding, undo, midnight and saving. Run it with `node widget/save-test.js`
 - `tanks/`: the 10 drawings as SVG files
-- `design/previews/`: pictures of the designs, with [all six side by side](design/previews/all-designs.png)
-- `design/canvas-source/`: source files of the Claude design canvas (designs A to F). They need that canvas to run, so they don't work if you open them in a browser.
+- `design/previews/`: pictures of the designs, with [the first six side by side](design/previews/all-designs.png)
+- `design/canvas-source/`: source files of the Claude design canvas. They need that canvas to run, so they don't work if you open them in a browser
 
-## To decide
+## Use it yourself
 
-- iPhone or Android
-- Small or wide size
-- Reset to an empty bag at midnight?
+The widget runs in the Claude app on an iPhone with iOS 26.4 or later. It is not a separate app. Two values in `widget/widget.js` are placeholders:
+
+- `NAME`: the name at the top
+- `YOUR_GOOGLE_SHEET_ID`: the ID of a Google Sheet with a tab called `Log`, `Date` in A1, `Water (ml)` in B1, and column A formatted as `yyyy-mm-dd`
+
+`FIRST` in the same file is the date that goes into row 2 of the sheet.
 
 ## Later
 

@@ -1,0 +1,24 @@
+{
+ "skill": "f578aba9.5cf536d8",
+ "harness": "1.7",
+ "name": "Fish Tank Water",
+ "prompt": "a water tracking widget that shows my daily intake through fishes and their tanks: a plastic bag with a small fish at 200 ml, a goldfish in a round bowl at 1L, an aquarium with stingrays at 3L. Coral pink background #F88379. Fill the glass, then Add. Name on top. A chart of the last 7 days, and a button that saves to my Google Sheets water log. Reset to an empty bag overnight",
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Google Sheets",
+  "tools": [
+   "get_values",
+   "update_values"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "asked",
+   "words": "reset to an empty bag overnight",
+   "every": 1440
+  }
+ ]
+}
