@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A betta in a tall glass vase</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: {{size}}px; height: {{size}}px; background: {{bg}}">
+<svg viewBox="0 0 300 300" width="100%" height="100%" role="img" aria-label="A betta in a tall glass vase" style="display: block">
+<defs><linearGradient id="t3w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C4F0F2"/><stop offset="1" stop-color="#46B2D0"/></linearGradient><clipPath id="t3c"><path d="M76 26C92 92 66 146 66 200C66 250 104 270 150 270C196 270 234 250 234 200C234 146 208 92 224 26Z"/></clipPath></defs><ellipse cx="156" cy="272" rx="76" ry="9" fill="#C9574F"/><g clip-path="url(#t3c)"><rect width="300" height="300" fill="#FFD0C8"/><rect y="76" width="300" height="230" fill="url(#t3w)"/><path d="M189 258C174 214.8 208 193.2 192 150C218 193.2 194 220.2 205 258Z" fill="#1F8A6A"/><path d="M202 258C192 225.6 222 209.4 214 177.0C232 214.8 210 231.0 216 258Z" fill="#3DB98A"/><ellipse cx="150" cy="76" rx="70" ry="7" fill="#E8FBFC"/><path d="M50 246Q100 232 150 244T250 240V300H50Z" fill="#fff"/><path d="M50 256Q100 246 150 256T250 250V300H50Z" fill="#DCE8EE"/><g fill="#A9BFCB"><ellipse cx="104" cy="252" rx="4" ry="3"/><ellipse cx="128" cy="257" rx="5" ry="3"/><ellipse cx="150" cy="262" rx="4" ry="3"/><ellipse cx="176" cy="252" rx="5" ry="3"/><ellipse cx="196" cy="257" rx="4" ry="3"/></g></g><g transform="translate(130 166) rotate(-5) scale(0.76 0.76)"><path d="M10 -8C22 -60 84 -66 104 -34C92 -24 112 -4 98 10C108 34 78 62 58 50C40 64 14 34 10 8Z" fill="#5A2FC2"/><path d="M22 -10C38 -38 64 -48 90 -36M26 -4C50 -16 74 -18 98 -12M26 3C50 8 74 14 94 22M22 10C34 28 50 40 64 44" stroke="#A98BFF" stroke-width="3.5" fill="none" stroke-linecap="round"/><path d="M-20 -13C-22 -48 14 -66 36 -48C24 -38 24 -20 18 -8Z" fill="#7647E8"/><path d="M-12 -18C-8 -36 4 -46 20 -46M0 -16C4 -28 12 -36 24 -40" stroke="#C6B3FF" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M-24 11C-30 44 -4 74 22 66C14 48 26 24 18 6Z" fill="#7647E8"/><path d="M-14 18C-14 38 -4 52 10 58M0 16C2 30 6 40 14 46" stroke="#C6B3FF" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M-58 0C-48 -18 -12 -22 22 -8V8C-10 22 -46 18 -58 0Z" fill="#2B5BE8"/><path d="M-54 5C-42 17 -10 19 22 8V2C-10 11 -36 11 -54 5Z" fill="#7FC4FF"/><path d="M-34 -13C-28 -5 -28 6 -34 14" stroke="#1B3AA8" stroke-width="3" fill="none"/><path d="M-26 8C-30 30 -38 40 -46 46C-46 30 -40 16 -34 9Z" fill="#FF5C8A"/><circle cx="-44" cy="-3" r="5.5" fill="#fff"/><circle cx="-44.8" cy="-3" r="3.6" fill="#22131A"/><circle cx="-45.9" cy="-4.7" r="1.3" fill="#fff"/></g><g fill="none" stroke="#fff" stroke-width="2.2"><circle cx="104" cy="122" r="4"/><circle cx="110" cy="108" r="3"/><circle cx="106" cy="96" r="2.5"/></g><path d="M76 26C92 92 66 146 66 200C66 250 104 270 150 270C196 270 234 250 234 200C234 146 208 92 224 26" fill="none" stroke="#fff" stroke-width="5"/><ellipse cx="150" cy="26" rx="74" ry="9" fill="#FFB9B0" stroke="#fff" stroke-width="5"/><path d="M96 48C100 84 90 112 84 142" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M80 164v8" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+</svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":450,"height":450}}'>
+class Component extends DCLogic {
+renderVals() { return { size: this.props.size ?? 450, bg: this.props.bg ?? '#F88379', full: !this.props.empty, alone: this.props.size === undefined }; }
+}
+</script>
+</body>
+</html>

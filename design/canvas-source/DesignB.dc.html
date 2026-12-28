@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Design B: glass, mug, bottle</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="box-sizing: border-box; width: 803px; height: 299px; padding: 36px; display: flex; gap: 25px; background: #E3EAF0; font-family: ui-rounded, 'SF Pro Rounded', Nunito, system-ui, sans-serif">
+<div style="position: relative; flex: none; width: 227px; height: 227px; border-radius: 34px; overflow: hidden; background: #F88379; color: #3B0D12">
+<div style="position: absolute; left: 2px; top: 4px; "><div style="width: 144px; height: 144px; transform: {{flip}}">
+<sc-if value="{{ s0 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank01" size="{{ 144 }}" bg="transparent" empty="{{ true }}" hint-size="144px,144px"></dc-import></sc-if>
+<sc-if value="{{ s1 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank01" size="{{ 144 }}" bg="transparent" hint-size="144px,144px"></dc-import></sc-if>
+<sc-if value="{{ s2 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank02" size="{{ 144 }}" bg="transparent" hint-size="144px,144px"></dc-import></sc-if>
+<sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank03" size="{{ 144 }}" bg="transparent" hint-size="144px,144px"></dc-import></sc-if>
+<sc-if value="{{ s4 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank04" size="{{ 144 }}" bg="transparent" hint-size="144px,144px"></dc-import></sc-if>
+<sc-if value="{{ s5 }}" hint-placeholder-val="{{ true }}"><dc-import name="Tank05" size="{{ 144 }}" bg="transparent" hint-size="144px,144px"></dc-import></sc-if>
+<sc-if value="{{ s6 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank06" size="{{ 144 }}" bg="transparent" hint-size="144px,144px"></dc-import></sc-if>
+<sc-if value="{{ s7 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank07" size="{{ 144 }}" bg="transparent" hint-size="144px,144px"></dc-import></sc-if>
+<sc-if value="{{ s8 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank08" size="{{ 144 }}" bg="transparent" hint-size="144px,144px"></dc-import></sc-if>
+<sc-if value="{{ s9 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank09" size="{{ 144 }}" bg="transparent" hint-size="144px,144px"></dc-import></sc-if>
+<sc-if value="{{ s10 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank10" size="{{ 144 }}" bg="transparent" hint-size="144px,144px"></dc-import></sc-if>
+</div></div>
+<div style="position: absolute; left: 148px; top: 36px; white-space: nowrap"><div style="font-size: 30px; line-height: 1; font-weight: 900; letter-spacing: -1px">{{n}}</div><div style="margin-top: 4px; font-size: 16px; line-height: 1.2; font-weight: 800">{{unit}}</div></div>
+<div style="position: absolute; left: 12px; top: 153px; "><div style="display: flex; gap: 8px"><button onClick="{{ add200 }}" aria-label="Add 200 ml" style="border: 0; padding: 0; font-family: inherit; cursor: pointer; width: 62.3px; height: 62px; border-radius: 18px; background: #fff; color: #3B0D12; font-size: 18px; line-height: 1.1; font-weight: 900"><svg viewBox="0 0 26 26" width="24" height="24" fill="none" stroke="#3B0D12" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true" style="display: block; margin: 0 auto 3px"><path d="M7 5H19L17.500 22H8.500Z"/><path d="M7.700 12H18.300"/></svg>200</button><button onClick="{{ add330 }}" aria-label="Add 330 ml" style="border: 0; padding: 0; font-family: inherit; cursor: pointer; width: 62.3px; height: 62px; border-radius: 18px; background: #fff; color: #3B0D12; font-size: 18px; line-height: 1.1; font-weight: 900"><svg viewBox="0 0 26 26" width="24" height="24" fill="none" stroke="#3B0D12" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true" style="display: block; margin: 0 auto 3px"><path d="M5 6H17V20Q17 22 15 22H7Q5 22 5 20Z"/><path d="M17 10H20Q22 10 22 12V14Q22 17 17 17"/></svg>330</button><button onClick="{{ add500 }}" aria-label="Add 500 ml" style="border: 0; padding: 0; font-family: inherit; cursor: pointer; width: 62.3px; height: 62px; border-radius: 18px; background: #fff; color: #3B0D12; font-size: 18px; line-height: 1.1; font-weight: 900"><svg viewBox="0 0 26 26" width="24" height="24" fill="none" stroke="#3B0D12" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true" style="display: block; margin: 0 auto 3px"><path d="M10 2H16V6Q19 8 19 11V21Q19 23 17 23H9Q7 23 7 21V11Q7 8 10 6Z"/><path d="M7 14H19"/></svg>500</button></div></div>
+</div>
+<div style="position: relative; flex: none; width: 479px; height: 227px; border-radius: 34px; overflow: hidden; background: #F88379; color: #3B0D12">
+<div style="position: absolute; left: 2px; top: 2px; "><div style="width: 223px; height: 223px; transform: {{flip}}">
+<sc-if value="{{ s0 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank01" size="{{ 223 }}" bg="transparent" empty="{{ true }}" hint-size="223px,223px"></dc-import></sc-if>
+<sc-if value="{{ s1 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank01" size="{{ 223 }}" bg="transparent" hint-size="223px,223px"></dc-import></sc-if>
+<sc-if value="{{ s2 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank02" size="{{ 223 }}" bg="transparent" hint-size="223px,223px"></dc-import></sc-if>
+<sc-if value="{{ s3 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank03" size="{{ 223 }}" bg="transparent" hint-size="223px,223px"></dc-import></sc-if>
+<sc-if value="{{ s4 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank04" size="{{ 223 }}" bg="transparent" hint-size="223px,223px"></dc-import></sc-if>
+<sc-if value="{{ s5 }}" hint-placeholder-val="{{ true }}"><dc-import name="Tank05" size="{{ 223 }}" bg="transparent" hint-size="223px,223px"></dc-import></sc-if>
+<sc-if value="{{ s6 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank06" size="{{ 223 }}" bg="transparent" hint-size="223px,223px"></dc-import></sc-if>
+<sc-if value="{{ s7 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank07" size="{{ 223 }}" bg="transparent" hint-size="223px,223px"></dc-import></sc-if>
+<sc-if value="{{ s8 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank08" size="{{ 223 }}" bg="transparent" hint-size="223px,223px"></dc-import></sc-if>
+<sc-if value="{{ s9 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank09" size="{{ 223 }}" bg="transparent" hint-size="223px,223px"></dc-import></sc-if>
+<sc-if value="{{ s10 }}" hint-placeholder-val="{{ false }}"><dc-import name="Tank10" size="{{ 223 }}" bg="transparent" hint-size="223px,223px"></dc-import></sc-if>
+</div></div>
+<div style="position: absolute; left: 238px; top: 22px; "><div style="font-size: 62px; line-height: 1; font-weight: 900; letter-spacing: -1px">{{n}}</div><div style="margin-top: 4px; font-size: 21px; line-height: 1.2; font-weight: 800">{{unit}}</div></div>
+<div style="position: absolute; right: 14px; top: 20px; "><button onClick="{{ undo }}" style="border: 0; padding: 0; font-family: inherit; cursor: pointer; width: 62px; height: 48px; background: transparent; color: #3B0D12; font-size: 18px; font-weight: 800; text-align: left; text-decoration: underline; text-underline-offset: 4px">Undo</button></div>
+<div style="position: absolute; right: 16px; top: 137px; "><div style="display: flex; gap: 8px"><button onClick="{{ add200 }}" aria-label="Add 200 ml" style="border: 0; padding: 0; font-family: inherit; cursor: pointer; width: 70px; height: 74px; border-radius: 18px; background: #fff; color: #3B0D12; font-size: 18px; line-height: 1.1; font-weight: 900"><svg viewBox="0 0 26 26" width="28" height="28" fill="none" stroke="#3B0D12" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true" style="display: block; margin: 0 auto 3px"><path d="M7 5H19L17.500 22H8.500Z"/><path d="M7.700 12H18.300"/></svg>200</button><button onClick="{{ add330 }}" aria-label="Add 330 ml" style="border: 0; padding: 0; font-family: inherit; cursor: pointer; width: 70px; height: 74px; border-radius: 18px; background: #fff; color: #3B0D12; font-size: 18px; line-height: 1.1; font-weight: 900"><svg viewBox="0 0 26 26" width="28" height="28" fill="none" stroke="#3B0D12" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true" style="display: block; margin: 0 auto 3px"><path d="M5 6H17V20Q17 22 15 22H7Q5 22 5 20Z"/><path d="M17 10H20Q22 10 22 12V14Q22 17 17 17"/></svg>330</button><button onClick="{{ add500 }}" aria-label="Add 500 ml" style="border: 0; padding: 0; font-family: inherit; cursor: pointer; width: 70px; height: 74px; border-radius: 18px; background: #fff; color: #3B0D12; font-size: 18px; line-height: 1.1; font-weight: 900"><svg viewBox="0 0 26 26" width="28" height="28" fill="none" stroke="#3B0D12" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true" style="display: block; margin: 0 auto 3px"><path d="M10 2H16V6Q19 8 19 11V21Q19 23 17 23H9Q7 23 7 21V11Q7 8 10 6Z"/><path d="M7 14H19"/></svg>500</button></div></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":803,"height":299}}'>
+class Component extends DCLogic {
+state = { log: [200, 200, 200, 200, 200], amt: 200 };
+renderVals() {
+const steps = [200, 400, 600, 800, 1000, 1400, 1800, 2200, 2600, 3000];
+const log = this.state.log, stageOf = (ml) => steps.filter((s) => ml >= s).length;
+const total = log.reduce((a, b) => a + b, 0), stage = stageOf(total);
+let same = 0, sum = 0;
+for (const a of log) { const was = stageOf(sum); sum += a; same = stageOf(sum) === was ? same + 1 : 0; }
+const fmt = (ml) => ml < 1000 ? [String(ml), 'ml'] : [String(Math.round(ml / 10) / 100), 'L'];
+const add = (a) => () => this.setState((s) => ({ log: [...s.log, a] }));
+const setAmt = (f) => () => this.setState((s) => ({ amt: f(s.amt) }));
+const [n, unit] = fmt(total);
+const v = {
+n, unit: unit + ' today', amt: this.state.amt,
+next: stage < 10 ? 'Next tank at ' + fmt(steps[stage]).join(' ') : 'Biggest tank reached',
+flip: same % 2 ? 'scaleX(-1)' : 'none',
+add200: add(200), add330: add(330), add500: add(500), addAmt: add(this.state.amt),
+undo: () => this.setState((s) => ({ log: s.log.slice(0, -1) })),
+less: setAmt((a) => Math.max(50, a - 50)), more: setAmt((a) => Math.min(1000, a + 50)),
+cycle: setAmt((a) => a === 200 ? 330 : a === 330 ? 500 : 200),
+};
+for (let i = 0; i <= 10; i++) v['s' + i] = stage === i;
+return v;
+}
+}
+</script>
+</body>
+</html>
